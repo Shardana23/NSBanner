@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Italiano: usato quando la lingua di sistema del telefono è l'italiano. -->
+    <string name="app_name">NSBanner</string>
+    <string name="title">NSBanner</string>
+    <string name="subtitle">Gestisci i pop-up delle notifiche Android</string>
+
+    <string name="card_title">Banner heads-up</string>
+    <string name="card_subtitle">I pop-up in alto quando arriva una notifica</string>
+    <string name="switch_desc">Attiva o disattiva i banner di sistema</string>
+
+    <string name="status_on">Attivi</string>
+    <string name="status_off">Disattivati</string>
+    <string name="detail_on">I pop-up di sistema sono mostrati.</string>
+    <string name="detail_off">I pop-up di sistema sono nascosti.</string>
+
+    <string name="action_test">Notifica di prova</string>
+    <string name="action_tile">Aggiungi al pannello rapido</string>
+    <string name="action_support">☕ Offri un caffè</string>
+    <string name="action_copy">Copia comando</string>
+    <string name="action_retry">Verifica</string>
+    <string name="support_open_error">Nessun browser disponibile per aprire la pagina di supporto</string>
+
+    <string name="info_title">Cosa cambia</string>
+    <string name="info_body">Con i banner disattivati, le notifiche continuano ad arrivare nella barra di stato, nel pannello notifiche e nella Dynamic Island. Spariscono solo i pop-up di sistema, così non li vedi in doppio.</string>
+
+    <string name="error_title">Permesso necessario</string>
+    <string name="error_body">NSBanner ha bisogno del permesso WRITE_SECURE_SETTINGS per cambiare questa impostazione di sistema. Concedilo una volta dal computer con:</string>
+    <string name="grant_command">adb shell pm grant io.github.shardana23.nsbanner android.permission.WRITE_SECURE_SETTINGS</string>
+
+    <string name="write_error">Impossibile cambiare l\'impostazione: %1$s</string>
+
+    <string name="copied">Comando copiato</string>
+    <string name="permission_granted">Permesso concesso</string>
+    <string name="permission_missing">Permesso ancora mancante</string>
+
+    <string name="test_title">Prova NSBanner</string>
+    <string name="test_text">Se questo pop-up compare in alto, i banner di sistema sono attivi. Tocca per aprire NSBanner.</string>
+    <string name="test_channel_name">Notifiche di prova</string>
+    <string name="test_channel_desc">Notifiche temporanee per provare i banner heads-up.</string>
+    <string name="test_sent">Notifica di prova inviata</string>
+    <string name="test_sent_banners_off">Banner disattivati: la prova apparirà solo nel pannello notifiche.</string>
+    <string name="test_permission_denied">Permesso notifiche negato: impossibile mostrare la prova.</string>
+
+    <string name="tile_label">Banner</string>
+    <string name="tile_added">Tile aggiunto al pannello rapido</string>
+    <string name="tile_already_added">Tile già presente nel pannello rapido</string>
+    <string name="tile_add_error">Impossibile aggiungere il tile</string>
+</resources>

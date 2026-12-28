@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default locale: English (used for any system language other than Italian). -->
+    <string name="app_name">NSBanner</string>
+    <string name="title">NSBanner</string>
+    <string name="subtitle">Control system notification pop-ups</string>
+
+    <string name="card_title">Heads-up banners</string>
+    <string name="card_subtitle">Pop-ups at the top when a notification arrives</string>
+    <string name="switch_desc">Turn system banners on or off</string>
+
+    <string name="status_on">On</string>
+    <string name="status_off">Off</string>
+    <string name="detail_on">System pop-ups are shown.</string>
+    <string name="detail_off">System pop-ups are hidden.</string>
+
+    <string name="action_test">Test notification</string>
+    <string name="action_tile">Add to Quick Settings</string>
+    <string name="action_support">☕ Buy me a coffee</string>
+    <string name="action_copy">Copy command</string>
+    <string name="action_retry">Check again</string>
+    <string name="support_url" translatable="false">https://buymeacoffee.com/shardana23</string>
+    <string name="support_open_error">No browser available to open the support page</string>
+
+    <string name="info_title">What changes</string>
+    <string name="info_body">With banners off, notifications still arrive in the status bar, the notification panel and the Dynamic Island. Only the system pop-ups disappear, so you don\'t see them twice.</string>
+
+    <string name="error_title">Permission required</string>
+    <string name="error_body">NSBanner needs the WRITE_SECURE_SETTINGS permission to change this system setting. Grant it once from a computer with:</string>
+    <string name="grant_command">adb shell pm grant io.github.shardana23.nsbanner android.permission.WRITE_SECURE_SETTINGS</string>
+
+    <string name="write_error">Could not change the setting: %1$s</string>
+
+    <string name="copied">Command copied</string>
+    <string name="permission_granted">Permission granted</string>
+    <string name="permission_missing">Permission still missing</string>
+
+    <string name="test_title">NSBanner test</string>
+    <string name="test_text">If this pop-up appears at the top, system banners are on. Tap to open NSBanner.</string>
+    <string name="test_channel_name">Test notifications</string>
+    <string name="test_channel_desc">Temporary notifications used to try heads-up banners.</string>
+    <string name="test_sent">Test notification sent</string>
+    <string name="test_sent_banners_off">Banners are off: the test will only appear in the notification panel.</string>
+    <string name="test_permission_denied">Notification permission denied: the test cannot be shown.</string>
+
+    <string name="tile_label">Banners</string>
+    <string name="tile_added">Quick Settings tile added</string>
+    <string name="tile_already_added">Quick Settings tile already present</string>
+    <string name="tile_add_error">Could not add the Quick Settings tile</string>
+</resources>
