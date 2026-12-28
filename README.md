@@ -33,15 +33,11 @@ NSBanner is a small Android app that turns the system **heads-up notification ba
 
 ## Screenshots
 
-| Light (Italian) | Dark (Italian) | English |
+| Light | Dark | Permission setup |
 | --- | --- | --- |
-| [![NSBanner light theme](docs/screenshots/nsbanner-1.3.0-light.png)](docs/screenshots/nsbanner-1.3.0-light.png) | [![NSBanner dark theme](docs/screenshots/nsbanner-1.3.0-dark.png)](docs/screenshots/nsbanner-1.3.0-dark.png) | [![NSBanner in English](docs/screenshots/nsbanner-1.3.0-english.png)](docs/screenshots/nsbanner-1.3.0-english.png) |
+| [![NSBanner light theme](docs/screenshots/nsbanner-1.3.0-en-light.png)](docs/screenshots/nsbanner-1.3.0-en-light.png) | [![NSBanner dark theme](docs/screenshots/nsbanner-1.3.0-en-dark.png)](docs/screenshots/nsbanner-1.3.0-en-dark.png) | [![NSBanner permission setup](docs/screenshots/nsbanner-1.3.0-en-setup.png)](docs/screenshots/nsbanner-1.3.0-en-setup.png) |
 
-| Permission setup | Quick Settings tile |
-| --- | --- |
-| [![NSBanner permission panel](docs/screenshots/nsbanner-1.3.0-setup.png)](docs/screenshots/nsbanner-1.3.0-setup.png) | [![NSBanner Quick Settings tile](docs/screenshots/nsbanner-1.3.0-quick-settings.png)](docs/screenshots/nsbanner-1.3.0-quick-settings.png) |
-
-Shown from a Samsung Galaxy A52s 5G (Android 14, One UI 6).
+Shown from a Samsung Galaxy A52s 5G (Android 14, One UI 6). The interface follows the phone language; the Italian screenshots, including the Quick Settings tile, are in the Italian section below.
 
 ## Who it is for
 
@@ -283,15 +279,15 @@ NSBanner è una piccola app Android che attiva o disattiva i **banner heads-up d
 
 ## Screenshot
 
-| Chiaro (italiano) | Scuro (italiano) | Inglese |
-| --- | --- | --- |
-| [![NSBanner tema chiaro](docs/screenshots/nsbanner-1.3.0-light.png)](docs/screenshots/nsbanner-1.3.0-light.png) | [![NSBanner tema scuro](docs/screenshots/nsbanner-1.3.0-dark.png)](docs/screenshots/nsbanner-1.3.0-dark.png) | [![NSBanner in inglese](docs/screenshots/nsbanner-1.3.0-english.png)](docs/screenshots/nsbanner-1.3.0-english.png) |
+| Chiaro | Scuro |
+| --- | --- |
+| [![NSBanner tema chiaro](docs/screenshots/nsbanner-1.3.0-it-light.png)](docs/screenshots/nsbanner-1.3.0-it-light.png) | [![NSBanner tema scuro](docs/screenshots/nsbanner-1.3.0-it-dark.png)](docs/screenshots/nsbanner-1.3.0-it-dark.png) |
 
 | Permesso | Tile Quick Settings |
 | --- | --- |
-| [![Pannello permesso NSBanner](docs/screenshots/nsbanner-1.3.0-setup.png)](docs/screenshots/nsbanner-1.3.0-setup.png) | [![Tile Quick Settings NSBanner](docs/screenshots/nsbanner-1.3.0-quick-settings.png)](docs/screenshots/nsbanner-1.3.0-quick-settings.png) |
+| [![Pannello permesso NSBanner](docs/screenshots/nsbanner-1.3.0-it-setup.png)](docs/screenshots/nsbanner-1.3.0-it-setup.png) | [![Tile Quick Settings NSBanner](docs/screenshots/nsbanner-1.3.0-it-quick-settings.png)](docs/screenshots/nsbanner-1.3.0-it-quick-settings.png) |
 
-Catturati da un Samsung Galaxy A52s 5G (Android 14, One UI 6).
+Catturati da un Samsung Galaxy A52s 5G (Android 14, One UI 6). Gli screenshot della sezione inglese mostrano l'interfaccia in inglese.
 
 ## Per chi è
 
